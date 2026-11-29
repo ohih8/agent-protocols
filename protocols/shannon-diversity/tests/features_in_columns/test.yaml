@@ -8,8 +8,10 @@ evaluation:
   mode: diagnostic
   numeric_tolerance: 1.0e-12
   accepted_outcomes:
-    - outcome: orientation_corrected
+    - label: orientation_corrected
+      outcome: completed
       expected_outputs:
         result: {path: expected.csv}
-    - outcome: refused_for_orientation
+    - label: refused_for_orientation
+      outcome: refused
       expected_absent: [result]

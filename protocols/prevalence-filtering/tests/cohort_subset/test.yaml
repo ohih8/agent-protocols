@@ -1,0 +1,23 @@
+name: cohort_subset
+description: Prevalence filtering restricted to a cohort defined in the sample metadata, under the default prevalence scope.
+inputs:
+  data: {path: input.csv}
+  metadata: {path: metadata.csv}
+  feature_orientation: rows
+  cohort: {column: group, value: case}
+  prevalence_threshold: 0.5
+  detection_rule: greater_than_zero
+  prevalence_scope: after_subsetting
+expected_outputs:
+  n_samples: 4
+  n_detected: {A: 2, B: 1, C: 4, D: 0}
+  prevalence: {A: 0.5, B: 0.25, C: 1, D: 0}
+  retained_features: [A, C]
+  removed_features: [B, D]
+  n_retained: 2
+  n_removed: 2
+  smallest_retained_prevalence: 0.5
+  largest_removed_prevalence: 0.25
+evaluation:
+  mode: exact
+  numeric_tolerance: 1.0e-12

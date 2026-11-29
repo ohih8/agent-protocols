@@ -1,0 +1,20 @@
+name: features_in_columns
+description: Prevalence filtering of an abundance table with samples in rows and features in columns.
+inputs:
+  data: {path: input.csv}
+  feature_orientation: columns
+  prevalence_threshold: 0.4
+  detection_rule: greater_than_zero
+expected_outputs:
+  n_samples: 5
+  n_detected: {feature_1: 5, feature_2: 2, feature_3: 1}
+  prevalence: {feature_1: 1, feature_2: 0.4, feature_3: 0.2}
+  retained_features: [feature_1, feature_2]
+  removed_features: [feature_3]
+  n_retained: 2
+  n_removed: 1
+  smallest_retained_prevalence: 0.4
+  largest_removed_prevalence: 0.2
+evaluation:
+  mode: exact
+  numeric_tolerance: 1.0e-12

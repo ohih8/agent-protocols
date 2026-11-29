@@ -1,0 +1,10 @@
+n_samples: [number, mapping]
+n_detected: mapping
+prevalence: mapping
+retained_features: [list, mapping]
+removed_features: [list, mapping]
+n_retained: [number, mapping]
+n_removed: [number, mapping]
+smallest_retained_prevalence: [number, mapping]
+largest_removed_prevalence: [number, mapping]
+filtered_table: {file: csv, header: {input: data}}

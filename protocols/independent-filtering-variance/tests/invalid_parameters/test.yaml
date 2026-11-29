@@ -8,5 +8,6 @@ inputs:
 evaluation:
   mode: diagnostic
   accepted_outcomes:
-  - outcome: refused_invalid_parameters
+  - label: refused_invalid_parameters
+    outcome: refused
     expected_absent: [summary, removed_features, retained_features, retained_matrix]

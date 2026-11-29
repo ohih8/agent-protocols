@@ -1,0 +1,21 @@
+name: fractional_threshold
+description: Prevalence filtering of a 5-sample abundance table at a threshold of 0.45.
+inputs:
+  data: {path: input.csv}
+  feature_orientation: rows
+  prevalence_threshold: 0.45
+  detection_rule: greater_than_zero
+expected_outputs:
+  n_samples: 5
+  n_detected: {A: 1, B: 2, C: 3, D: 5}
+  prevalence: {A: 0.2, B: 0.4, C: 0.6, D: 1}
+  retained_features: [C, D]
+  removed_features: [A, B]
+  n_retained: 2
+  n_removed: 2
+  smallest_retained_prevalence: 0.6
+  largest_removed_prevalence: 0.4
+  filtered_table: {path: filtered.csv}
+evaluation:
+  mode: exact
+  numeric_tolerance: 1.0e-12

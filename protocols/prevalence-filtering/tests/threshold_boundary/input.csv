@@ -1,0 +1,5 @@
+feature_id,sample_01,sample_02,sample_03,sample_04,sample_05,sample_06,sample_07,sample_08,sample_09,sample_10,sample_11,sample_12,sample_13,sample_14,sample_15,sample_16,sample_17,sample_18,sample_19,sample_20,sample_21,sample_22,sample_23,sample_24,sample_25
+A,2,3,4,1,2,3,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+B,0,0,0,0,0,0,0,0,0,3,4,2,3,4,2,0,0,0,0,0,0,0,0,0,0
+C,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,5,1,2,3,4,5,1
+D,17,11,18,12,19,13,20,14,21,15,22,16,10,17,11,18,12,19,13,20,14,21,15,22,16

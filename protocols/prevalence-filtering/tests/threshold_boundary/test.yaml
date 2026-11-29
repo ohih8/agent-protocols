@@ -1,0 +1,21 @@
+name: threshold_boundary
+description: Prevalence filtering of a 25-sample abundance table at a threshold of 0.28.
+inputs:
+  data: {path: input.csv}
+  feature_orientation: rows
+  prevalence_threshold: 0.28
+  detection_rule: greater_than_zero
+expected_outputs:
+  n_samples: 25
+  n_detected: {A: 7, B: 6, C: 8, D: 25}
+  prevalence: {A: 0.28, B: 0.24, C: 0.32, D: 1}
+  retained_features: [A, C, D]
+  removed_features: [B]
+  n_retained: 3
+  n_removed: 1
+  smallest_retained_prevalence: 0.28
+  largest_removed_prevalence: 0.24
+  filtered_table: {path: filtered.csv}
+evaluation:
+  mode: exact
+  numeric_tolerance: 1.0e-12

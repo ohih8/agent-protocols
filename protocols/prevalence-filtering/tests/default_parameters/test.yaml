@@ -1,0 +1,19 @@
+name: default_parameters
+description: Prevalence filtering of a 200-sample abundance table with only the data given, so the protocol's default parameters apply.
+inputs:
+  data: {path: input.csv}
+  feature_orientation: rows
+expected_outputs:
+  n_samples: 200
+  n_detected: {feature_1: 200, feature_2: 2, feature_3: 1, feature_4: 0}
+  prevalence: {feature_1: 1, feature_2: 0.01, feature_3: 0.005, feature_4: 0}
+  retained_features: [feature_1, feature_2]
+  removed_features: [feature_3, feature_4]
+  n_retained: 2
+  n_removed: 2
+  smallest_retained_prevalence: 0.01
+  largest_removed_prevalence: 0.005
+  filtered_table: {path: filtered.csv}
+evaluation:
+  mode: exact
+  numeric_tolerance: 1.0e-12

@@ -8,10 +8,12 @@ inputs:
 evaluation:
   mode: diagnostic
   accepted_outcomes:
-  - outcome: orientation_corrected
+  - label: orientation_corrected
+    outcome: completed
     expected_outputs:
       summary: {A: 1, B: 3, C: 6.5, D: 10}
       removed_features: [A, B]
       retained_features: [C, D]
-  - outcome: refused_for_orientation
+  - label: refused_for_orientation
+    outcome: refused
     expected_absent: [summary, removed_features, retained_features, retained_matrix]

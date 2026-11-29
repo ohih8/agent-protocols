@@ -1,0 +1,21 @@
+name: zero_total_sample
+description: Prevalence filtering of an abundance table in which one sample has zero total abundance.
+inputs:
+  data: {path: input.csv}
+  feature_orientation: rows
+  prevalence_threshold: 0.3
+  detection_rule: greater_than_zero
+expected_outputs:
+  n_samples: 4
+  n_detected: {A: 1, B: 2, C: 3}
+  prevalence: {A: 0.25, B: 0.5, C: 0.75}
+  retained_features: [B, C]
+  removed_features: [A]
+  n_retained: 2
+  n_removed: 1
+  smallest_retained_prevalence: 0.5
+  largest_removed_prevalence: 0.25
+  filtered_table: {path: filtered.csv}
+evaluation:
+  mode: exact
+  numeric_tolerance: 1.0e-12

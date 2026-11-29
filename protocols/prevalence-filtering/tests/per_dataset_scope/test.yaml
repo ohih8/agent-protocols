@@ -1,0 +1,27 @@
+name: per_dataset_scope
+description: Prevalence filtering of samples from two datasets with per-dataset scope; every output is keyed by dataset identifier.
+inputs:
+  data: {path: input.csv}
+  metadata: {path: metadata.csv}
+  feature_orientation: rows
+  dataset_column: dataset
+  prevalence_threshold: 0.5
+  detection_rule: greater_than_zero
+  multi_dataset_scope: per_dataset
+expected_outputs:
+  n_samples: {study_1: 4, study_2: 4}
+  n_detected:
+    study_1: {A: 3, B: 1, C: 2, D: 0}
+    study_2: {A: 0, B: 1, C: 2, D: 4}
+  prevalence:
+    study_1: {A: 0.75, B: 0.25, C: 0.5, D: 0}
+    study_2: {A: 0, B: 0.25, C: 0.5, D: 1}
+  retained_features: {study_1: [A, C], study_2: [C, D]}
+  removed_features: {study_1: [B, D], study_2: [A, B]}
+  n_retained: {study_1: 2, study_2: 2}
+  n_removed: {study_1: 2, study_2: 2}
+  smallest_retained_prevalence: {study_1: 0.5, study_2: 0.5}
+  largest_removed_prevalence: {study_1: 0.25, study_2: 0.25}
+evaluation:
+  mode: exact
+  numeric_tolerance: 1.0e-12

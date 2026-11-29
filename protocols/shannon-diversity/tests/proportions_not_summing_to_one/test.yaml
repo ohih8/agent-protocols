@@ -7,5 +7,6 @@ inputs:
 evaluation:
   mode: diagnostic
   accepted_outcomes:
-    - outcome: refused_for_proportions_not_summing_to_one
+    - label: refused_for_proportions_not_summing_to_one
+      outcome: refused
       expected_absent: [result]

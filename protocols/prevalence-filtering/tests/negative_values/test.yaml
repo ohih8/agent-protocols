@@ -1,0 +1,13 @@
+name: negative_values
+description: An abundance table containing a negative value.
+inputs:
+  data: {path: input.csv}
+  feature_orientation: rows
+  prevalence_threshold: 0.5
+  detection_rule: greater_than_zero
+evaluation:
+  mode: diagnostic
+  accepted_outcomes:
+    - label: refused_for_negative_values
+      outcome: refused
+      expected_absent: [n_detected, prevalence, retained_features, removed_features, filtered_table]

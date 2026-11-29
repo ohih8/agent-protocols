@@ -1,0 +1,16 @@
+name: no_eligible_samples
+description: A cohort definition whose value does not occur in the sample metadata.
+inputs:
+  data: {path: input.csv}
+  metadata: {path: metadata.csv}
+  feature_orientation: rows
+  cohort: {column: group, value: treated}
+  prevalence_threshold: 0.5
+  detection_rule: greater_than_zero
+  prevalence_scope: after_subsetting
+evaluation:
+  mode: diagnostic
+  accepted_outcomes:
+    - label: stopped_no_eligible_samples
+      outcome: refused
+      expected_absent: [n_detected, prevalence, retained_features, removed_features, filtered_table]

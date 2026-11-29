@@ -1,0 +1,4 @@
+feature_id,sample_a,sample_b,sample_c
+feature_1,2,1,3
+feature_2,0,-1,4
+feature_3,1,0,0

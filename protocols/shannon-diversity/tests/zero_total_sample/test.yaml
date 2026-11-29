@@ -7,5 +7,6 @@ inputs:
 evaluation:
   mode: diagnostic
   accepted_outcomes:
-    - outcome: refused_for_zero_total_sample
+    - label: refused_for_zero_total_sample
+      outcome: refused
       expected_absent: [result]

@@ -1,0 +1,9 @@
+summary: mapping
+non_missing_counts: mapping
+n_eligible: number
+m: number
+cutoff: [number, "null"]
+removed_features: list
+retained_features: list
+excluded_features: list
+retained_matrix: {file: csv, header: {input: data}}

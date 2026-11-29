@@ -1,0 +1,23 @@
+name: detection_floor
+description: Prevalence filtering of relative abundances with a positive detection floor of 0.001.
+inputs:
+  data: {path: input.csv}
+  feature_orientation: rows
+  prevalence_threshold: 0.5
+  detection_rule: greater_than_floor
+  detection_floor: 0.001
+  detection_floor_units: relative abundance
+expected_outputs:
+  n_samples: 4
+  n_detected: {A: 0, B: 2, C: 1, D: 4}
+  prevalence: {A: 0, B: 0.5, C: 0.25, D: 1}
+  retained_features: [B, D]
+  removed_features: [A, C]
+  n_retained: 2
+  n_removed: 2
+  smallest_retained_prevalence: 0.5
+  largest_removed_prevalence: 0.25
+  filtered_table: {path: filtered.csv}
+evaluation:
+  mode: exact
+  numeric_tolerance: 1.0e-12
