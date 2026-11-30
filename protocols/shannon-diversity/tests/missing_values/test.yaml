@@ -10,3 +10,4 @@ evaluation:
     - label: refused_for_missing_values
       outcome: refused
       expected_absent: [result]
+      expected_reason: missing

@@ -19,3 +19,4 @@ evaluation:
   - label: refused_for_orientation
     outcome: refused
     expected_absent: [summary, removed_features, retained_features, retained_matrix]
+    expected_reason: column

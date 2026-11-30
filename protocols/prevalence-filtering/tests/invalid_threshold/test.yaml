@@ -11,3 +11,4 @@ evaluation:
     - label: refused_for_invalid_threshold
       outcome: refused
       expected_absent: [n_detected, prevalence, retained_features, removed_features, filtered_table]
+      expected_reason: threshold

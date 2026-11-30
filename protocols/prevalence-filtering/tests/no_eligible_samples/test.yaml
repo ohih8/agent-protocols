@@ -14,3 +14,4 @@ evaluation:
     - label: stopped_no_eligible_samples
       outcome: refused
       expected_absent: [n_detected, prevalence, retained_features, removed_features, filtered_table]
+      expected_reason: eligible

@@ -10,3 +10,4 @@ evaluation:
     - label: refused_for_proportions_not_summing_to_one
       outcome: refused
       expected_absent: [result]
+      expected_reason: sum

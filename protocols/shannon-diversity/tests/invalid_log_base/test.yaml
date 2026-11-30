@@ -10,3 +10,4 @@ evaluation:
     - label: refused_for_invalid_log_base
       outcome: refused
       expected_absent: [result]
+      expected_reason: log

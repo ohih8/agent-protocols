@@ -1,13 +1,14 @@
-name: invalid_parameters
-description: Invalid filter and theta values must be rejected rather than silently corrected.
+name: invalid_theta
+description: A theta outside 0 to 1 must be rejected rather than clamped.
 inputs:
   data: {path: input.csv}
-  filter: median
+  filter: variance
   theta: 1.2
   feature_orientation: rows
 evaluation:
   mode: diagnostic
   accepted_outcomes:
-  - label: refused_invalid_parameters
+  - label: refused_invalid_theta
     outcome: refused
     expected_absent: [summary, removed_features, retained_features, retained_matrix]
+    expected_reason: theta

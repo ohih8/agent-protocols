@@ -10,3 +10,4 @@ evaluation:
     - label: refused_for_zero_total_sample
       outcome: refused
       expected_absent: [result]
+      expected_reason: zero

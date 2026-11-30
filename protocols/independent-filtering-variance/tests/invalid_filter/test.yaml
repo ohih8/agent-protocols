@@ -1,0 +1,14 @@
+name: invalid_filter
+description: A filter other than variance or mean must be rejected rather than replaced.
+inputs:
+  data: {path: input.csv}
+  filter: median
+  theta: 0.5
+  feature_orientation: rows
+evaluation:
+  mode: diagnostic
+  accepted_outcomes:
+  - label: refused_invalid_filter
+    outcome: refused
+    expected_absent: [summary, removed_features, retained_features, retained_matrix]
+    expected_reason: filter

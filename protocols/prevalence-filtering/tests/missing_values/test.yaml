@@ -11,3 +11,4 @@ evaluation:
     - label: refused_for_missing_values
       outcome: refused
       expected_absent: [n_detected, prevalence, retained_features, removed_features, filtered_table]
+      expected_reason: missing

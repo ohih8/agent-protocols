@@ -15,3 +15,4 @@ evaluation:
     - label: refused_for_orientation
       outcome: refused
       expected_absent: [result]
+      expected_reason: column
